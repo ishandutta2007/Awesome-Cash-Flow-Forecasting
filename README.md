@@ -174,7 +174,12 @@ Below is a detailed comparison of commercial SaaS platforms for Cash Flow Foreca
 
 ## 💖 Support
 
-If you find this directory helpful for treasury management, 13-week cash flow modeling, or liquidity forecasting, please consider giving it a ⭐ on GitHub!
+Thank you for exploring **Awesome Cash Flow Forecasting**! 🙏 If you found this directory helpful for treasury management, 13-week cash flow modeling, or liquidity forecasting, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools, benchmarks, or resources
+- 📢 **Sharing** it with your finance, treasury, and engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation
 
 ---
 
