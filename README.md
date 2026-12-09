@@ -1,28 +1,18 @@
-# Awesome-Cash-Flow-Forecasting
+# 🚀 Awesome-Cash-Flow-Forecasting
 
-## Top Cash Flow Forecasting & Treasury Liquidity Ecosystem
+## 💰 Top Cash Flow Forecasting & Treasury Liquidity Ecosystem
 
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cash Flow Forecasting Banner" width="100%" />
+</p>
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -149,3 +139,51 @@ Below is a detailed comparison of commercial SaaS platforms for Cash Flow Foreca
 | **[Trovata](https://trovata.io)** | **~$250M+ Valuation** ($53M+ raised, Series B; J.P. Morgan/Wells Fargo backed) | ⚡ Open-banking-native **Enterprise Cash Management & Forecasting** platform automating multi-bank data aggregation (`J.P. Morgan`, `BofA`, `Citi`, `Wells Fargo`) and ML cash forecasts. | Direct corporate bank APIs, multi-currency cash positioning, ML forecasting & ERP integrations | **Starts at ~$1,500/month** ($1,500–$3,000+/month by bank accounts & volume) | **No permanent free tier or self-serve trial**; guided live bank-API & forecasting demo upon inquiry |
 
 | **[Cashforce (TIS — Treasury Intelligence Solutions)](https://tispayments.com)** | **~$250M+ Parent Valuation** (Acquired by TIS; $130M+ raised) | ⚙️ Enterprise **Cash Forecasting & Working Capital Analytics** engine using ML to predict customer payment behavior (`DSO`) and simulate multi-entity liquidity scenarios. | ERP open-item (`AR`/`AP`) AI payment prediction, multi-bank connectivity & variance tracking | **No public list price** (Enterprise annual subscription, typically **$25,000+/year** scoped by entities & ERP connectors) | **No permanent free tier or self-serve trial**; tailored enterprise cash-forecasting demo upon request |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🌟 Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏢 **ERP & Accounting** | Full-featured open-source ERP with accounting, invoicing, bank synchronization, and cash-flow reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🏢 **ERP & Accounting** | Open-source ERP with double-entry accounting, AR/AP aging, payment reconciliation, and cash-flow statements. |
+| **[Prophet](https://github.com/facebook/prophet)** | [![GitHub stars](https://img.shields.io/github/stars/facebook/prophet?style=social&color=white)](https://github.com/facebook/prophet/stargazers) | 📈 **Time-Series Forecasting** | Additive regression forecasting library by Meta for daily/weekly/seasonal cash-flow & revenue time series. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | 💰 **Self-Hosted Ledger** | Self-hosted personal & SMB financial manager with budgets, recurring bills, and cash-flow projections. |
+| **[Actual Budget](https://github.com/actualbudget/actual)** | [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | 💰 **Self-Hosted Ledger** | Local-first envelope budgeting & cash-flow planning tool with bank sync (`GoCardless` / `SimpleFIN`). |
+| **[Darts](https://github.com/unit8co/darts)** | [![GitHub stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers) | 🤖 **ML Forecasting** | Python library for user-friendly forecasting and anomaly detection on time series (ARIMA to Transformers). |
+| **[sktime](https://github.com/sktime/sktime)** | [![GitHub stars](https://img.shields.io/github/stars/sktime/sktime?style=social&color=white)](https://github.com/sktime/sktime/stargazers) | 🤖 **ML Forecasting** | Unified Python framework for machine learning with time series, forecasting, and backtesting. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | 🧾 **SMB Accounting** | Free, open-source online accounting software for small businesses to track cash flow, invoices, and expenses. |
+| **[StatsForecast](https://github.com/Nixtla/statsforecast)** | [![GitHub stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers) | ⚡ **Econometric Forecasting** | Lightning-fast statistical & econometric forecasting models (`AutoARIMA`, `ETS`, `Theta`) in Python. |
+| **[Chronos](https://github.com/amazon-science/chronos-forecasting)** | [![GitHub stars](https://img.shields.io/github/stars/amazon-science/chronos-forecasting?style=social&color=white)](https://github.com/amazon-science/chronos-forecasting/stargazers) | 🧠 **Foundation Models** | Pretrained time-series forecasting foundation models by Amazon Science for zero-shot cash & demand forecasting. |
+| **[hledger](https://github.com/hledger/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/hledger/hledger?style=social&color=white)](https://github.com/hledger/hledger/stargazers) | ⌨️ **Plain-Text Accounting** | Robust, cross-platform plain-text accounting tool with CLI/web cash-flow reports and forecasting rules. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | ⌨️ **Plain-Text Accounting** | Double-entry bookkeeping from text files, pairing with `Fava` for interactive cash-flow & net-worth charts. |
+| **[NeuralForecast](https://github.com/Nixtla/neuralforecast)** | [![GitHub stars](https://img.shields.io/github/stars/Nixtla/neuralforecast?style=social&color=white)](https://github.com/Nixtla/neuralforecast/stargazers) | 🧠 **Deep Learning Forecasting** | Scalable neural forecasting models (`NHITS`, `NBEATS`, `TFT`, `PatchTST`) for multivariate cash-flow series. |
+| **[Moov ISO 20022](https://github.com/moov-io/iso20022)** | [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers) | 🏦 **Bank Statement Parsers** | Go library for reading, writing, and validating `ISO 20022` (`camt.052`, `camt.053`, `pain.001`) treasury messages. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Forecasting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cash-Flow-Forecasting&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this directory helpful for treasury management, 13-week cash flow modeling, or liquidity forecasting, please consider giving it a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new SaaS platform, open-source forecasting library, or treasury standard.
+
+---
+
+## ⚖️ Disclaimer
+
+This repository is for informational purposes only and does not constitute financial, treasury, or investment advice. Pricing and feature details are subject to change by respective vendors.
